@@ -216,7 +216,6 @@ cad-quoting-engine/
 │   └── Pump Manifold v3.step    # Complex manifold (493KB)
 ├── requirements.txt         # Python dependencies
 ├── README.md               # This comprehensive guide
-├── IMPROVEMENTS_SUMMARY.md # Detailed improvements documentation
 ├── .gitignore              # Git ignore rules
 └── venv/                   # Virtual environment (not in git)
 ```
